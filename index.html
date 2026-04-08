@@ -1,0 +1,225 @@
+<!--mulainya website dengan HTML-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uprak Muhammad arya pratama</title>
+<!--syle untuk dipakai tampa bootstrap >:D-->
+    <style>
+
+    nav {
+      font-family: Arial, sans-serif;
+      background-color: #b31818;
+      margin: 0;
+      padding: 0;
+    }
+    .top {
+      font-family: Arial, sans-serif;
+      background-color: #afafaf;
+      margin: 0;
+      padding: 0;
+    }
+   .btn1 {
+      font-family: Arial, sans-serif;
+      background-color: #9bee6b;
+      margin: 10px;
+      padding: 8px;
+      border-radius: 20%;
+      border: none;
+    }
+
+   .btn1:hover {
+      font-family: Arial, sans-serif;
+      background-color: #87d169;
+      color: #000000;
+      margin: 10px;
+      padding: 10.5px;
+    }
+   .btn2 {
+      font-family: Arial, sans-serif;
+      background-color: #d81414;
+      margin: 10px;
+      padding: 10px;
+      border-radius: 20%;
+      border: none;
+    }
+
+   .btn2:hover {
+      font-family: Arial, sans-serif;
+      background-color: #ff6c6c;
+      color: #5e5e5e;
+      margin: 10px;
+      padding: 12px;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #a17515;
+  
+    }
+
+    
+    #wa-btn {
+      position: relative;
+      bottom: 20px;
+      right: 20px;
+      background-color: #a4ffc6;
+      color: rgb(0, 0, 0);
+      border: none;
+      padding: 15px 20px;
+      border-radius: 50px;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    #wa-btn:hover {
+      background-color: #5dd68b;
+    }
+  </style>
+</head>
+<body>
+ </style>
+
+</head>
+    <body>
+<!--agar built in syle dari bootstrap bisa, sebagai link untuk sumber line code agar bisa-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+<!-- ini adalah navigasi bar, untuk membantu cari sesuatu di website secara mudah-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-css">
+    <div class="container">
+        <a class="navbar-brand" href="#">praktik ku</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+    </div>
+</nav>
+
+<!--text besar untuk di isi apa saja buat di display dan text kecil dibawah text besar-->
+<div class="top bg-css p-5 text-center">
+    <h1>Ini ujian praktek ICT saya :D</h1>
+    <p>Deskripsi saya untuk Ujian praktek</p>
+</div>
+
+<!--table untuk nge display link/product dengan section-->
+<section id="produk" class="container py-5">
+    <h2 class="text-center mb-4">request</h2>
+<!--link link product--> 
+        <div class="row">
+          <div class="col-md-3">
+              <div class="card">
+                <img src="OIP.png" class="card-img-top">
+                <div class="card-body text-center">
+                <h5>PKN</h5>
+                <p>D:</p>
+               <button class="btn2 btn-css">Help</button>
+              </div>
+         </div>  
+    </div>
+<!--link link product--> 
+    <div class="col-md-3">
+        <div class="card">
+            <img src="sad.jfif" class="card-img-top">
+            <div class="card-body text-center">
+            <h5>Tas</h5>
+            <p>sedih sangat ye</p>
+            <button class="btn2 btn-css">Bantuin?</button>
+            </div>
+        </div>
+    </div>
+<!--link link product-->   
+    <div class="col-md-3">
+        <div class="card">
+            <img src="SOS.jfif" class="card-img-top">
+            <div class="card-body text-center">
+            <h5>...---...</h5>
+            <p>send help?</p>
+            <button class="btn2 btn-css">SOS recieved</button>
+            </div>
+        </div>
+    </div>
+<!--link link product-->   
+    <div class="col-md-3">
+        <div class="card">
+        <img src="oil.jpg" class="card-img-top">
+            <div class="card-body text-center">
+            <h5>fresh american oil! 200L per barrel</h5>
+            <p>Rp 12.000.000</p>
+            <button class="btn2 btn-css">Beli</button>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+
+<!--fill form section-->
+<section id="contact" class="bg-light py-5">
+    <div class="container">
+    <h2 class="text-center mb-4">Contact</h2>
+        <div class="row justify-content-center">
+        <div class="col-md-6">
+<!--fill form-->
+        <form>
+            <div class="mb-3">
+
+            <label class="form-label">Nama penolong</label>
+            <input type="text" class="form-control">
+            </div>
+            <div class="mb-3">
+            <label class="form-label">Email 911</label>
+            <input type="email" class="form-control">
+            </div>
+            <div class="mb-3">
+            <label class="form-label">Pesan SOS</label>
+            <textarea class="form-control"></textarea>
+            </div>
+            <button class="btn1 btn-css">kirim pls</button>
+            </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--kaki :> scroll bawah di website untuk melihat-->
+<footer class="bg-css text-white text-center p-3">
+    <p>Website Ujian Praktik (yes yes)</p>
+    <!-- Tombol WhatsApp eh uh tolongan -->
+  <button id="wa-btn">HELP ME IN WHATSAPP PLS PLS PLS AAA</button>
+</footer>
+
+<!--agar built in javascript dari bootstrap bisa, sebagai link untuk sumber line code agar bisa-->
+    <script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    // Tombol WhatsApp pertolongan :> (tidak bisa lol)
+    const waBtn = document.getElementById("wa-btn");
+    const waNumber = "6282125581235"; // 🔹 Ganti dengan nomor WhatsApp kamu (gunakan format internasional tanpa +)
+
+    waBtn.addEventListener("click", () => {
+      const message = `Halo, saya ingin membantu:
+${cartItems.map((item, i) => `${i+1}. ${item}`).join("\n")}
+Total: Rp ${cartTotal.toLocaleString()}
+
+Terima kasih 🙏`;
+
+      const encodedMsg = encodeURIComponent(message);
+      window.open(`https://wa.me/${waNumber}?text=${encodedMsg}`, "_blank");
+    });
+</script>
+<!--beberapa variable bg di ganti ke CSS agar bisa di modifikasi costum di <style>!-->
+</body>
+</html>
